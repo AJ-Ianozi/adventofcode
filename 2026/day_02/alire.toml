@@ -1,0 +1,12 @@
+name = "day_02"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["aj"]
+maintainers = ["aj <aj@ianozi.com>"]
+maintainers-logins = ["aj-ianozi"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["day_02"]
